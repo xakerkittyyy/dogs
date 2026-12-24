@@ -607,7 +607,7 @@ footer > img{
 
     footer > h1{
         font-size: 30px;
-        width: 511px;
+        width: 18rem;
         grid-column: 1/2;
     }
     footer > p{
